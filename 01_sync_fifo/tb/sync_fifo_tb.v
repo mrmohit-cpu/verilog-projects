@@ -12,9 +12,6 @@
 //   - Inputs are driven on the NEGATIVE clock edge
 //   - DUT outputs are sampled/checked at the POSITIVE edge, before the DUT's
 //     non-blocking updates take effect
-//
-// Override parameters from the command line, e.g. with Icarus:
-//   iverilog -g2012 -Ptb_sync_fifo.DEPTH=4 -Ptb_sync_fifo.DATA_WIDTH=32 ...
 //==============================================================================
 `timescale 1ns/1ps
 
