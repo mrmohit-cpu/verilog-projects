@@ -1,16 +1,7 @@
 //==============================================================================
 // sync_fifo.v : Synchronous (single-clock) FIFO
 //------------------------------------------------------------------------------
-// - Parameterized data width and depth (DEPTH must be a power of two, >= 2)
-// - Synchronous, active-high reset
-// - Registered read: when rd_en is accepted at clock edge N, rd_data/rd_valid
-//   are valid after edge N (i.e. during cycle N+1). Latency = 1 cycle.
-// - Full/empty are derived from (ADDR_W+1)-bit pointers (extra MSB = wrap bit)
-// - Writes while full and reads while empty are ignored and flagged by
-//   one-cycle overflow / underflow pulses.
-// - Simultaneous read+write is supported in every state except where one side
-//   is blocked (write blocked when full, read blocked when empty).
-//==============================================================================
+
 `timescale 1ns/1ps
 
 module sync_fifo #(
