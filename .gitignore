@@ -1,0 +1,32 @@
+# Simulation outputs
+sim/
+*.vcd
+*.vvp
+*.fst
+*.wdb
+*.wlf
+*.log
+obj_dir/
+xsim.dir/
+webtalk*
+xvlog.pb
+xelab.pb
+xsim*.backup.*
+.Xil/
+
+# Vivado project/synthesis junk
+*.jou
+*.str
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+vivado_*.backup.*
+reports/
+
+# Editors / OS
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

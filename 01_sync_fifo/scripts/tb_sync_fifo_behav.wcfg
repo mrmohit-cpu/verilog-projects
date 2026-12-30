@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_sync_fifo_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_sync_fifo" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,000.001 ns"></ZoomEndTime>
+      <Cursor1Time time="1,000.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="340"></NameColumnWidth>
+      <ValueColumnWidth column_width="155"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="40" />
+   <wvobject fp_name="/tb_sync_fifo/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/wr_en" type="logic">
+      <obj_property name="ElementShortName">wr_en</obj_property>
+      <obj_property name="ObjectShortName">wr_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/wr_data" type="array">
+      <obj_property name="ElementShortName">wr_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/rd_en" type="logic">
+      <obj_property name="ElementShortName">rd_en</obj_property>
+      <obj_property name="ObjectShortName">rd_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/rd_data" type="array">
+      <obj_property name="ElementShortName">rd_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/rd_valid" type="logic">
+      <obj_property name="ElementShortName">rd_valid</obj_property>
+      <obj_property name="ObjectShortName">rd_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/full" type="logic">
+      <obj_property name="ElementShortName">full</obj_property>
+      <obj_property name="ObjectShortName">full</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/empty" type="logic">
+      <obj_property name="ElementShortName">empty</obj_property>
+      <obj_property name="ObjectShortName">empty</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/count" type="array">
+      <obj_property name="ElementShortName">count[4:0]</obj_property>
+      <obj_property name="ObjectShortName">count[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/overflow" type="logic">
+      <obj_property name="ElementShortName">overflow</obj_property>
+      <obj_property name="ObjectShortName">overflow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/underflow" type="logic">
+      <obj_property name="ElementShortName">underflow</obj_property>
+      <obj_property name="ObjectShortName">underflow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/m_mem" type="array">
+      <obj_property name="ElementShortName">m_mem[0:15][7:0]</obj_property>
+      <obj_property name="ObjectShortName">m_mem[0:15][7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/m_wr" type="array">
+      <obj_property name="ElementShortName">m_wr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_wr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/m_rd" type="array">
+      <obj_property name="ElementShortName">m_rd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_rd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/m_cnt" type="array">
+      <obj_property name="ElementShortName">m_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_cnt[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/m_rst_seen" type="logic">
+      <obj_property name="ElementShortName">m_rst_seen</obj_property>
+      <obj_property name="ObjectShortName">m_rst_seen</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/exp_valid" type="logic">
+      <obj_property name="ElementShortName">exp_valid</obj_property>
+      <obj_property name="ObjectShortName">exp_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/exp_data" type="array">
+      <obj_property name="ElementShortName">exp_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">exp_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/exp_ovf" type="logic">
+      <obj_property name="ElementShortName">exp_ovf</obj_property>
+      <obj_property name="ObjectShortName">exp_ovf</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/exp_unf" type="logic">
+      <obj_property name="ElementShortName">exp_unf</obj_property>
+      <obj_property name="ObjectShortName">exp_unf</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/checks" type="array">
+      <obj_property name="ElementShortName">checks[31:0]</obj_property>
+      <obj_property name="ObjectShortName">checks[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/cov_full" type="array">
+      <obj_property name="ElementShortName">cov_full[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_full[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/cov_empty" type="array">
+      <obj_property name="ElementShortName">cov_empty[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_empty[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/cov_ovf" type="array">
+      <obj_property name="ElementShortName">cov_ovf[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_ovf[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/cov_unf" type="array">
+      <obj_property name="ElementShortName">cov_unf[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_unf[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/cov_rw_both" type="array">
+      <obj_property name="ElementShortName">cov_rw_both[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_rw_both[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/cov_rw_mid" type="array">
+      <obj_property name="ElementShortName">cov_rw_mid[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_rw_mid[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/cov_wrap_w" type="array">
+      <obj_property name="ElementShortName">cov_wrap_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_wrap_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/cov_wrap_r" type="array">
+      <obj_property name="ElementShortName">cov_wrap_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_wrap_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/cov_rst_mid" type="array">
+      <obj_property name="ElementShortName">cov_rst_mid[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_rst_mid[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/seed_v" type="array">
+      <obj_property name="ElementShortName">seed_v[31:0]</obj_property>
+      <obj_property name="ObjectShortName">seed_v[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/next_data" type="array">
+      <obj_property name="ElementShortName">next_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">next_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/DEPTH" type="array">
+      <obj_property name="ElementShortName">DEPTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DEPTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/RAND_CYCLES" type="array">
+      <obj_property name="ElementShortName">RAND_CYCLES[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RAND_CYCLES[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/SEED" type="array">
+      <obj_property name="ElementShortName">SEED[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SEED[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sync_fifo/ADDR_W" type="array">
+      <obj_property name="ElementShortName">ADDR_W[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ADDR_W[31:0]</obj_property>
+   </wvobject>
+</wave_config>
