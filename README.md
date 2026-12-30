@@ -21,6 +21,9 @@ Everything simulates without any FPGA board, using Icarus Verilog (CI) or the Vi
 bash scripts/run_all.sh
 ```
 
+## Waveform
+https://github.com/mrmohit-cpu/verilog-projects/blob/e93fafad0f5250bdb6dbc512465304dd69043fa2/01_sync_fifo/docs/waveform.png
+
 ## Tools
 Icarus Verilog 12 | Verilator | Yosys | Vivado Simulator (xsim) | GTKWave
 
